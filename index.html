@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PatrickDev – Portfolio</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Inter', sans-serif;
+            background: #0d0d0f;
+            color: #efefef;
+        }
+
+        header {
+            padding: 80px 20px;
+            text-align: center;
+            background: linear-gradient(135deg, #151515 0%, #1d1d25 100%);
+            border-bottom: 1px solid #2a2a2a;
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+
+        .tagline {
+            font-size: 1.2rem;
+            color: #b5b5b5;
+        }
+
+        /* Section wrapper */
+        section {
+            max-width: 1100px;
+            margin: 60px auto;
+            padding: 0 20px;
+        }
+
+        h2 {
+            font-size: 2rem;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+        /* About Section */
+        .about {
+            background: #141417;
+            padding: 40px;
+            border-radius: 16px;
+            border: 1px solid #2b2b2f;
+            line-height: 1.6;
+        }
+
+        /* Skills */
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            justify-content: center;
+        }
+
+        .skill {
+            padding: 10px 18px;
+            background: #1c1c22;
+            border-radius: 12px;
+            border: 1px solid #2d2d33;
+            font-size: 0.95rem;
+        }
+
+        /* Project Cards */
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+            gap: 30px;
+        }
+
+        .project {
+            background: #141417;
+            border: 1px solid #27272d;
+            border-radius: 16px;
+            overflow: hidden;
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+
+        .project:hover {
+            transform: translateY(-5px);
+            border-color: #3f3fff;
+        }
+
+        .thumbnail {
+            height: 180px;
+            background: #222228;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.9rem;
+            color: #999;
+        }
+
+        .project-content {
+            padding: 20px;
+        }
+
+        .contact {
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        .contact button {
+            padding: 14px 28px;
+            background: #3f3fff;
+            border: none;
+            border-radius: 12px;
+            color: white;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: background 0.2s ease;
+        }
+
+        .contact button:hover {
+            background: #5a5aff;
+        }
+
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>PatrickDev</h1>
+    <div class="tagline">Roblox Programmer – OOP Systems, Frameworks & Gameplay Engineering</div>
+</header>
+
+<section>
+    <h2>About Me</h2>
+    <div class="about">
+        I develop modular, scalable Roblox systems built with clean OOP architecture.
+        With 3+ years of experience, I specialize in combat systems, gameplay mechanics,
+        custom tools, UI systems, and optimized frameworks.  
+        <br><br>
+        I currently accept short-term commissions with rapid turnaround and high code quality.
+    </div>
+</section>
+
+<section>
+    <h2>Skills</h2>
+    <div class="skills">
+        <div class="skill">Roblox Lua</div>
+        <div class="skill">OOP Architecture</div>
+        <div class="skill">Combat Systems</div>
+        <div class="skill">Datastores</div>
+        <div class="skill">ModuleScript Frameworks</div>
+        <div class="skill">Remote Events & Networking</div>
+        <div class="skill">Optimisation</div>
+        <div class="skill">Roblox Studio Tooling</div>
+    </div>
+</section>
+
+<section>
+    <h2>Featured Work</h2>
+    <div class="projects">
+
+        <div class="project">
+            <div class="thumbnail">
+                Video Preview / Thumbnail
+            </div>
+            <div class="project-content">
+                <h3>Combat System</h3>
+                <p>A modular, optimized melee combat system featuring hit detection, effects, parrying, and smooth animation integration.</p>
+            </div>
+        </div>
+
+        <div class="project">
+            <div class="thumbnail">Image/Preview</div>
+            <div class="project-content">
+                <h3>Ability Framework</h3>
+                <p>A flexible ability loader allowing designers to plug in new abilities without modifying core logic.</p>
+            </div>
+        </div>
+
+        <div class="project">
+            <div class="thumbnail">Image/Preview</div>
+            <div class="project-content">
+                <h3>NPC Behaviour Engine</h3>
+                <p>State-based AI system with modular action states, pathfinding, targeting, and event-driven reactions.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="contact">
+    <h2>Contact</h2>
+    <button onclick="window.location.href='https://discord.com/users/YOUR_ID'">
+        Contact Me on Discord
+    </button>
+</section>
+
+</body>
+</html>
